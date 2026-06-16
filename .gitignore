@@ -1,0 +1,36 @@
+# Private / local-only directories
+plots/
+receiverconfig.cr
+TAS template/
+overleaf_package_*/
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.log
+/main.pdf
+/supplementary.pdf
+
+# Submission/archive side products
+*.zip
+main_compile*.log
+
+# Generated outputs that are not reference artefacts
+repro/outputs/checks/
+repro/outputs/figures/
+reproducible/Rlibs/
+reproducible/outputs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData

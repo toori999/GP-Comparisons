@@ -1,0 +1,11 @@
+manuscript_section,language,runner,default_methods,data_source,output_prefix,default_repetitions,notes
+Section 3.2,R,scripts/run_all_R_simulations.R,"GP; ISO; SCAM; MBART; BF; SR","generated in R/utils/data_generators.R","section3_2_monotone_1d",25,"1D monotone functions: sine; sigmoid; stepwise_monotone"
+Section 3.2,MATLAB,matlab/scripts/run_all_matlab_simulations.m,"IP; CGP","generated in matlab/utils/draw_monotone_dataset.m","section3_2_monotone_1d_matlab",25,"MATLAB CGP uses the original long Gibbs sampler"
+Section 3.3,R,scripts/run_all_R_simulations.R,"GP; SCAM; BF; SR","generated in R/utils/data_generators.R","section3_3_convex_1d",25,"1D convex functions: cosh; parabola; stepwise_convex"
+Section 3.3,MATLAB,matlab/scripts/run_all_matlab_simulations.m,CGP,"generated in matlab/utils/draw_convex_dataset.m","section3_3_convex_1d_matlab",25,"MATLAB convex CGP only"
+Section 3.4,R,scripts/run_all_R_simulations.R,"GP; BF","generated in R/utils/data_generators.R","section3_4_2d_surface",1,"2D crash/mixing simulation; R side covers GP and BF/AGP"
+Section 3.4,MATLAB,matlab/scripts/run_all_matlab_simulations.m,"GP; IP; CGP","generated in matlab/utils/draw_crash_2d_dataset.m","section3_4_2d_surface_matlab",1,"2D crash/mixing simulation; full CGP can be slow"
+Section 4,R,scripts/run_real_data_R.R,"GP; SR; BF","data/real/cars-mbart.csv","section4_real_data",5 folds,"Used-car real data; log price vs normalized mileage"
+Section 4,MATLAB,matlab/scripts/run_real_data_matlab.m,"IP; CGP","data/real/cars-mbart.csv","section4_real_data_matlab",5 folds,"Used-car real data; MATLAB side"
+Smoke,R,scripts/run_smoke.R,"subset of R methods","generated in-memory","section3_2_monotone_1d; section3_3_convex_1d; section3_4_2d_surface",1,"Fast interface test; not manuscript results"
+Smoke,MATLAB,matlab/scripts/run_matlab_smoke.m,"IP; 2D GP/IP/short-CGP","generated in-memory plus real data","section3_2_monotone_1d_matlab; section3_4_2d_surface_matlab; section4_real_data_matlab",1 or 2 folds,"Fast interface test; 2D CGP deliberately shortened"

@@ -1,0 +1,6 @@
+outputs/
+Rlibs/
+third_party/matlab/
+.Rhistory
+.RData
+*.log

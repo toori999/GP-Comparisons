@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & MSE & NLPD & Coverage & Width & Time (s) \\
+\midrule
+IP & 0.1133 $\pm$ 0.1438 & 0.4585 $\pm$ 1.4386 & 0.8788 $\pm$ 0.1724 & 0.8937 $\pm$ 0.1015 & 0.1291 $\pm$ 0.0542 \\
+CGP & 0.0889 $\pm$ 0.0759 & 0.3499 $\pm$ 0.3162 & 0.9732 $\pm$ 0.0504 & 2.2739 $\pm$ 1.6227 & 0.4342 $\pm$ 0.0958 \\
+SR & 0.4466 $\pm$ 0.0872 & 3.8314 $\pm$ 1.1743 & 0.4012 $\pm$ 0.0830 & 0.9051 $\pm$ 0.0848 & 7.0316 $\pm$ 0.1021 \\
+BF & 0.5922 $\pm$ 0.1171 & 4.0437 $\pm$ 0.7581 & 0.3620 $\pm$ 0.0374 & 1.0384 $\pm$ 0.1178 & 0.0656 $\pm$ 0.0250 \\
+GP & 0.0844 $\pm$ 0.0955 & 0.4644 $\pm$ 0.1577 & 0.9992 $\pm$ 0.0028 & 2.2728 $\pm$ 0.2803 & 0.1448 $\pm$ 0.0139 \\
+ISO & 0.4808 $\pm$ 0.2124 & 31.6546 $\pm$ 11.8041 & 0.3100 $\pm$ 0.1029 & 0.3392 $\pm$ 0.0682 & 0.0004 $\pm$ 0.0020 \\
+SCAM & 0.1062 $\pm$ 0.0834 & 0.0995 $\pm$ 0.1762 & 0.9540 $\pm$ 0.0502 & 1.1437 $\pm$ 0.1820 & 0.0400 $\pm$ 0.0266 \\
+MBART & 0.2539 $\pm$ 0.1388 & 0.9172 $\pm$ 0.4907 & 0.8328 $\pm$ 0.0764 & 1.3880 $\pm$ 0.2083 & 0.3892 $\pm$ 0.0189 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Comparison of sine function.}
+\label{tab:sine}
+\end{table}

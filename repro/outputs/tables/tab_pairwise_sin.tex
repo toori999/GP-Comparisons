@@ -1,0 +1,46 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & CGP vs BF & paired t & $<0.0001$ & -3.6533 & $<0.0001$ \\
+MSE & CGP vs SR & paired t & $<0.0001$ & -2.9350 & $<0.0001$ \\
+MSE & IP vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9938 & $<0.0001$ \\
+MSE & IP vs SR & Wilcoxon signed-rank & $<0.0001$ & 0.9692 & $<0.0001$ \\
+MSE & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9385 & $<0.0001$ \\
+MSE & IP vs CGP & Wilcoxon signed-rank & 0.6865 & 0.0954 & 0.6865 \\
+NLPD & CGP vs BF & paired t & $<0.0001$ & -4.2018 & $<0.0001$ \\
+NLPD & CGP vs SR & paired t & $<0.0001$ & -2.8027 & $<0.0001$ \\
+NLPD & IP vs SR & Wilcoxon signed-rank & $<0.0001$ & 0.9692 & $<0.0001$ \\
+NLPD & IP vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9815 & $<0.0001$ \\
+NLPD & IP vs CGP & Wilcoxon signed-rank & 0.0409 & 0.4708 & 0.0817 \\
+NLPD & SR vs BF & paired t & 0.2236 & -0.2499 & 0.2236 \\
+Coverage & IP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Coverage & IP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Coverage & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Coverage & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Coverage & IP vs CGP & Wilcoxon signed-rank & 0.0046 & 0.7661 & 0.0093 \\
+Coverage & SR vs BF & Wilcoxon signed-rank & 0.0262 & 0.5326 & 0.0262 \\
+Width & IP vs BF & paired t & $<0.0001$ & -1.2383 & $<0.0001$ \\
+Width & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Width & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Width & IP vs CGP & Wilcoxon signed-rank & $<0.0001$ & 0.9631 & $<0.0001$ \\
+Width & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9631 & $<0.0001$ \\
+Width & IP vs SR & paired t & 0.5450 & -0.1228 & 0.5450 \\
+Time & SR vs BF & paired t & $<0.0001$ & 71.0964 & $<0.0001$ \\
+Time & IP vs SR & paired t & $<0.0001$ & -65.8919 & $<0.0001$ \\
+Time & CGP vs SR & paired t & $<0.0001$ & -41.7106 & $<0.0001$ \\
+Time & CGP vs BF & paired t & $<0.0001$ & 3.8874 & $<0.0001$ \\
+Time & IP vs CGP & paired t & $<0.0001$ & -2.3637 & $<0.0001$ \\
+Time & IP vs BF & paired t & $<0.0001$ & 0.9867 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for sine function.}
+\label{tab:pairwise-sin}
+\end{table}

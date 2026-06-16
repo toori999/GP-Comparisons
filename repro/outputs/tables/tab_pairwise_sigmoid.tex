@@ -1,0 +1,46 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & IP vs SR & paired t & 0.0002 & 0.8660 & 0.0014 \\
+MSE & IP vs BF & paired t & 0.0007 & 0.7771 & 0.0035 \\
+MSE & SR vs BF & paired t & 0.0086 & -0.5720 & 0.0345 \\
+MSE & CGP vs SR & Wilcoxon signed-rank & 0.0192 & 0.5385 & 0.0577 \\
+MSE & IP vs CGP & Wilcoxon signed-rank & 0.6668 & 0.1015 & 1.0000 \\
+MSE & CGP vs BF & Wilcoxon signed-rank & 0.6092 & 0.1200 & 1.0000 \\
+NLPD & CGP vs SR & paired t & $<0.0001$ & 1.1072 & $<0.0001$ \\
+NLPD & CGP vs BF & Wilcoxon signed-rank & 0.0001 & 0.8831 & 0.0006 \\
+NLPD & IP vs CGP & Wilcoxon signed-rank & 0.0003 & 0.8400 & 0.0010 \\
+NLPD & IP vs SR & Wilcoxon signed-rank & 0.0207 & 0.5323 & 0.0620 \\
+NLPD & IP vs BF & paired t & 0.1139 & 0.3281 & 0.2013 \\
+NLPD & SR vs BF & paired t & 0.1006 & -0.3415 & 0.2013 \\
+Coverage & IP vs CGP & Wilcoxon signed-rank & 0.0005 & 0.9739 & 0.0025 \\
+Coverage & CGP vs BF & Wilcoxon signed-rank & 0.0004 & 0.9263 & 0.0025 \\
+Coverage & CGP vs SR & Wilcoxon signed-rank & 0.0026 & 0.8366 & 0.0105 \\
+Coverage & IP vs SR & paired t & 0.5201 & -0.1306 & 1.0000 \\
+Coverage & IP vs BF & paired t & 0.8888 & -0.0283 & 1.0000 \\
+Coverage & SR vs BF & paired t & 0.4998 & 0.1371 & 1.0000 \\
+Width & IP vs BF & paired t & $<0.0001$ & -3.2943 & $<0.0001$ \\
+Width & SR vs BF & paired t & $<0.0001$ & -2.4629 & $<0.0001$ \\
+Width & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Width & IP vs CGP & Wilcoxon signed-rank & $<0.0001$ & 0.9815 & $<0.0001$ \\
+Width & IP vs SR & paired t & $<0.0001$ & 1.0250 & $<0.0001$ \\
+Width & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9385 & $<0.0001$ \\
+Time & IP vs BF & paired t & $<0.0001$ & 2.4710 & $<0.0001$ \\
+Time & IP vs CGP & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & IP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for scaled logistic sigmoid function.}
+\label{tab:pairwise-sigmoid}
+\end{table}

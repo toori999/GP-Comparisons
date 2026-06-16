@@ -1,0 +1,31 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & CGP vs BF & paired t & $<0.0001$ & -27.9058 & $<0.0001$ \\
+MSE & SR vs BF & paired t & $<0.0001$ & -22.6589 & $<0.0001$ \\
+MSE & CGP vs SR & paired t & $<0.0001$ & -1.6795 & $<0.0001$ \\
+NLPD & CGP vs BF & paired t & $<0.0001$ & -9.1634 & $<0.0001$ \\
+NLPD & SR vs BF & paired t & $<0.0001$ & -7.3826 & $<0.0001$ \\
+NLPD & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 0.9262 & $<0.0001$ \\
+Coverage & SR vs BF & paired t & $<0.0001$ & 5.4804 & $<0.0001$ \\
+Coverage & CGP vs BF & paired t & $<0.0001$ & 3.9950 & $<0.0001$ \\
+Coverage & CGP vs SR & paired t & 0.1566 & 0.2925 & 0.1566 \\
+Width & SR vs BF & paired t & $<0.0001$ & -8.8384 & $<0.0001$ \\
+Width & CGP vs BF & paired t & $<0.0001$ & -8.2833 & $<0.0001$ \\
+Width & CGP vs SR & paired t & $<0.0001$ & -1.0220 & $<0.0001$ \\
+Time & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for cosh function.}
+\label{tab:pairwise-cosh}
+\end{table}

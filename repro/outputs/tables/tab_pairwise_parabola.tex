@@ -1,0 +1,31 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & SR vs BF & paired t & 0.0018 & 0.7039 & 0.0053 \\
+MSE & CGP vs BF & Wilcoxon signed-rank & 0.0084 & 0.6062 & 0.0167 \\
+MSE & CGP vs SR & Wilcoxon signed-rank & 0.1965 & 0.2985 & 0.1965 \\
+NLPD & CGP vs SR & Wilcoxon signed-rank & 0.2365 & 0.2738 & 0.7094 \\
+NLPD & CGP vs BF & Wilcoxon signed-rank & 0.4352 & 0.1815 & 0.8704 \\
+NLPD & SR vs BF & paired t & 0.9393 & -0.0154 & 0.9393 \\
+Coverage & CGP vs BF & Wilcoxon signed-rank & 0.0006 & 0.9053 & 0.0017 \\
+Coverage & CGP vs SR & Wilcoxon signed-rank & 0.0222 & 0.6199 & 0.0258 \\
+Coverage & SR vs BF & Wilcoxon signed-rank & 0.0129 & 0.7619 & 0.0258 \\
+Width & SR vs BF & paired t & $<0.0001$ & -8.4464 & $<0.0001$ \\
+Width & CGP vs SR & paired t & $<0.0001$ & -3.6898 & $<0.0001$ \\
+Width & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for parabola function.}
+\label{tab:pairwise-parabola}
+\end{table}

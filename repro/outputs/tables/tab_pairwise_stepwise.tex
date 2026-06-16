@@ -1,0 +1,46 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & IP vs BF & paired t & $<0.0001$ & 2.1401 & $<0.0001$ \\
+MSE & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+MSE & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9938 & $<0.0001$ \\
+MSE & IP vs CGP & paired t & 0.0007 & -0.7729 & 0.0022 \\
+MSE & IP vs SR & Wilcoxon signed-rank & 0.0091 & 0.6000 & 0.0181 \\
+MSE & CGP vs SR & Wilcoxon signed-rank & 0.1874 & 0.3046 & 0.1874 \\
+NLPD & IP vs BF & paired t & $<0.0001$ & 2.8338 & $<0.0001$ \\
+NLPD & CGP vs BF & paired t & $<0.0001$ & 1.7675 & $<0.0001$ \\
+NLPD & SR vs BF & paired t & $<0.0001$ & 1.5948 & $<0.0001$ \\
+NLPD & IP vs CGP & paired t & $<0.0001$ & -1.0506 & $<0.0001$ \\
+NLPD & CGP vs SR & paired t & $<0.0001$ & 1.0680 & $<0.0001$ \\
+NLPD & IP vs SR & paired t & 0.8771 & -0.0313 & 0.8771 \\
+Coverage & SR vs BF & paired t & $<0.0001$ & -1.6292 & $<0.0001$ \\
+Coverage & IP vs BF & Wilcoxon signed-rank & $<0.0001$ & 0.9015 & 0.0004 \\
+Coverage & CGP vs BF & paired t & 0.0011 & -0.7428 & 0.0043 \\
+Coverage & IP vs SR & paired t & 0.1165 & 0.3256 & 0.3496 \\
+Coverage & CGP vs SR & paired t & 0.3313 & 0.1983 & 0.6625 \\
+Coverage & IP vs CGP & paired t & 1.0000 & 0.0000 & 1.0000 \\
+Width & IP vs BF & paired t & $<0.0001$ & 2.6804 & $<0.0001$ \\
+Width & SR vs BF & paired t & $<0.0001$ & 1.9868 & $<0.0001$ \\
+Width & CGP vs BF & Wilcoxon signed-rank & 0.0001 & 0.8831 & 0.0005 \\
+Width & IP vs SR & paired t & 0.0039 & 0.6398 & 0.0116 \\
+Width & CGP vs SR & Wilcoxon signed-rank & 0.0596 & 0.4338 & 0.1193 \\
+Width & IP vs CGP & Wilcoxon signed-rank & 0.1319 & 0.3477 & 0.1319 \\
+Time & SR vs BF & paired t & $<0.0001$ & 107.6903 & $<0.0001$ \\
+Time & IP vs SR & paired t & $<0.0001$ & -76.5310 & $<0.0001$ \\
+Time & IP vs BF & paired t & $<0.0001$ & 2.1031 & $<0.0001$ \\
+Time & IP vs CGP & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for monotone stepwise function.}
+\label{tab:pairwise-stepwise}
+\end{table}

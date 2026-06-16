@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & MSE & NLPD & Coverage & Width & Time (s) \\
+\midrule
+IP & 0.0597 $\pm$ 0.0164 & 0.3516 $\pm$ 0.2615 & 0.7992 $\pm$ 0.0534 & 0.6702 $\pm$ 0.0703 & 0.1494 $\pm$ 0.0502 \\
+CGP & 0.0886 $\pm$ 0.0424 & 1.2214 $\pm$ 0.8509 & 0.7992 $\pm$ 0.1474 & 1.9964 $\pm$ 3.3216 & 0.3652 $\pm$ 0.1176 \\
+SR & 0.0780 $\pm$ 0.0342 & 0.3647 $\pm$ 0.4467 & 0.7708 $\pm$ 0.1078 & 0.6502 $\pm$ 0.0629 & 6.8508 $\pm$ 0.0602 \\
+BF & 0.0323 $\pm$ 0.0159 & -0.3782 $\pm$ 0.3074 & 0.9236 $\pm$ 0.1021 & 0.5906 $\pm$ 0.0652 & 0.0464 $\pm$ 0.0125 \\
+GP & 0.0496 $\pm$ 0.0174 & 0.4033 $\pm$ 0.0843 & 1.0000 $\pm$ 0.0000 & 2.1801 $\pm$ 0.2140 & 0.1392 $\pm$ 0.0135 \\
+ISO & 0.1788 $\pm$ 0.0509 & 5.3195 $\pm$ 2.1542 & 0.5732 $\pm$ 0.1404 & 0.4364 $\pm$ 0.0611 & 0.0008 $\pm$ 0.0040 \\
+SCAM & 0.0826 $\pm$ 0.0663 & -0.0109 $\pm$ 0.3906 & 0.8928 $\pm$ 0.1171 & 0.9340 $\pm$ 0.3016 & 0.0400 $\pm$ 0.0158 \\
+MBART & 0.2384 $\pm$ 0.1576 & 1.0715 $\pm$ 0.6748 & 0.8468 $\pm$ 0.0819 & 1.0592 $\pm$ 0.1302 & 0.3844 $\pm$ 0.0212 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Comparison of monotone stepwise function.}
+\label{tab:stepwise}
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+metric & pair & test & p & effect & p\_holm \\
+\midrule
+MSE & CGP vs BF & paired t & $<0.0001$ & 2.6245 & $<0.0001$ \\
+MSE & SR vs BF & paired t & $<0.0001$ & 1.7594 & $<0.0001$ \\
+MSE & CGP vs SR & paired t & $<0.0001$ & 0.9333 & $<0.0001$ \\
+NLPD & SR vs BF & paired t & $<0.0001$ & 1.7555 & $<0.0001$ \\
+NLPD & CGP vs SR & paired t & $<0.0001$ & 1.5076 & $<0.0001$ \\
+NLPD & CGP vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Coverage & CGP vs BF & paired t & $<0.0001$ & -2.6119 & $<0.0001$ \\
+Coverage & SR vs BF & paired t & $<0.0001$ & -1.4987 & $<0.0001$ \\
+Coverage & CGP vs SR & paired t & $<0.0001$ & -1.2724 & $<0.0001$ \\
+Width & CGP vs BF & paired t & $<0.0001$ & -1.6504 & $<0.0001$ \\
+Width & SR vs BF & Wilcoxon signed-rank & 0.0004 & 0.8154 & 0.0008 \\
+Width & CGP vs SR & paired t & 0.0422 & -0.4293 & 0.0422 \\
+Time & CGP vs BF & paired t & $<0.0001$ & 3.8372 & $<0.0001$ \\
+Time & CGP vs SR & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+Time & SR vs BF & Wilcoxon signed-rank & $<0.0001$ & 1.0000 & $<0.0001$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise tests for convex stepwise function.}
+\label{tab:pairwise-convex_stepwise}
+\end{table}

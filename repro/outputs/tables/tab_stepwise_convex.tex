@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & MSE & NLPD & Coverage & Width & Time (s) \\
+\midrule
+CGP & 0.0751 $\pm$ 0.0245 & 0.6041 $\pm$ 0.5211 & 0.7608 $\pm$ 0.0893 & 0.6485 $\pm$ 0.0730 & 0.5577 $\pm$ 0.1253 \\
+BF & 0.0261 $\pm$ 0.0159 & -0.4051 $\pm$ 0.3085 & 0.9548 $\pm$ 0.0907 & 0.7056 $\pm$ 0.0617 & 0.0656 $\pm$ 0.0092 \\
+SR & 0.0553 $\pm$ 0.0248 & 0.0634 $\pm$ 0.4222 & 0.8400 $\pm$ 0.0973 & 0.6640 $\pm$ 0.0587 & 7.1848 $\pm$ 0.2590 \\
+GP & 0.0435 $\pm$ 0.0172 & 0.3532 $\pm$ 0.0998 & 1.0000 $\pm$ 0.0000 & 2.0723 $\pm$ 0.2358 & 0.1364 $\pm$ 0.0141 \\
+SCAM & 0.0604 $\pm$ 0.0333 & -0.0939 $\pm$ 0.4461 & 0.8968 $\pm$ 0.1007 & 0.7480 $\pm$ 0.0757 & 0.0892 $\pm$ 0.0531 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Comparison of convex stepwise function.}
+\label{tab:stepwise_convex}
+\end{table}

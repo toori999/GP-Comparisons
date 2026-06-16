@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & mean\_cov $\pm$ sd\_cov & p\_t\_gt & p\_t\_gt\_holm & p\_w\_gt & p\_w\_gt\_holm \\
+\midrule
+IP & 0.8788 $\pm$ 0.1724 & 0.9751 & 1.0000 & 0.9162 & 1.0000 \\
+CGP & 0.9732 $\pm$ 0.0504 & 0.0152 & 0.0606 & 0.0096 & 0.0386 \\
+SR & 0.4012 $\pm$ 0.0830 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+BF & 0.3620 $\pm$ 0.0374 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Coverage results ($\geq 95\%$) and statistical verification for sine function.}
+\label{tab:cov-overall-sine-stats}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & MSE & NLPD & Coverage & Width & Time (s) \\
+\midrule
+IP & 0.1663 $\pm$ 0.0223 & 0.8587 $\pm$ 0.2698 & 0.8160 $\pm$ 0.0760 & 1.0907 $\pm$ 0.3021 & 8.2181 $\pm$ 4.3704 \\
+CGP & 0.1675 $\pm$ 0.0198 & 0.5277 $\pm$ 0.0602 & 0.9430 $\pm$ 0.0104 & 1.5953 $\pm$ 0.0262 & 21.8343 $\pm$ 1.6675 \\
+SR & 0.1682 $\pm$ 0.0170 & 0.5263 $\pm$ 0.0545 & 0.9360 $\pm$ 0.0108 & 1.5932 $\pm$ 0.0217 & 66.7220 $\pm$ 3.4158 \\
+BF & 0.1672 $\pm$ 0.0173 & 0.5259 $\pm$ 0.0518 & 0.9440 $\pm$ 0.0114 & 1.6142 $\pm$ 0.0217 & 14.4440 $\pm$ 1.0496 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Used-car data comparison under 5-fold cross-validation. Entries are mean $\pm$ standard deviation over folds; coverage and width refer to nominal 95\% intervals on held-out log-price.}
+\label{tab:car}
+\end{table}

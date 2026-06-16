@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & MSE & NLPD & Coverage & Width & Time (s) \\
+\midrule
+IP & 0.0327 $\pm$ 0.0175 & -0.4242 $\pm$ 0.3628 & 0.9036 $\pm$ 0.1199 & 0.4954 $\pm$ 0.0484 & 0.1359 $\pm$ 0.0356 \\
+CGP & 0.0588 $\pm$ 0.0922 & 0.4186 $\pm$ 0.7699 & 0.9716 $\pm$ 0.0643 & 3.3348 $\pm$ 3.7655 & 0.5942 $\pm$ 0.6864 \\
+SR & 0.0219 $\pm$ 0.0123 & -0.5663 $\pm$ 0.4785 & 0.9164 $\pm$ 0.1119 & 0.4588 $\pm$ 0.0565 & 7.2952 $\pm$ 0.2958 \\
+BF & 0.0273 $\pm$ 0.0139 & -0.4554 $\pm$ 0.3060 & 0.9048 $\pm$ 0.1145 & 0.5409 $\pm$ 0.0501 & 0.0428 $\pm$ 0.0146 \\
+GP & 0.0276 $\pm$ 0.0149 & 0.3366 $\pm$ 0.0951 & 1.0000 $\pm$ 0.0000 & 2.0958 $\pm$ 0.2341 & 0.1376 $\pm$ 0.0156 \\
+ISO & 0.0536 $\pm$ 0.0231 & 0.5690 $\pm$ 0.8938 & 0.7848 $\pm$ 0.1032 & 0.4796 $\pm$ 0.0567 & 0.0000 $\pm$ 0.0000 \\
+SCAM & 0.0797 $\pm$ 0.2666 & -0.6009 $\pm$ 0.3658 & 0.9596 $\pm$ 0.0925 & 0.6240 $\pm$ 0.1713 & 0.0396 $\pm$ 0.0146 \\
+MBART & 0.0549 $\pm$ 0.0341 & -0.2283 $\pm$ 0.4124 & 0.9384 $\pm$ 0.0313 & 0.6500 $\pm$ 0.0616 & 0.3904 $\pm$ 0.0224 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Comparison of scaled logistic sigmoid function.}
+\label{tab:sigmoid}
+\end{table}

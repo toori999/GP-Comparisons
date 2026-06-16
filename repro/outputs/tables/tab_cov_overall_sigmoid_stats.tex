@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}%
+\renewcommand{\arraystretch}{1.05}%
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & mean\_cov $\pm$ sd\_cov & p\_t\_gt & p\_t\_gt\_holm & p\_w\_gt & p\_w\_gt\_holm \\
+\midrule
+IP & 0.9036 $\pm$ 0.1199 & 0.9675 & 1.0000 & 0.8497 & 1.0000 \\
+CGP & 0.9716 $\pm$ 0.0643 & 0.0529 & 0.2117 & 0.0014 & 0.0057 \\
+SR & 0.9164 $\pm$ 0.1119 & 0.9269 & 1.0000 & 0.8601 & 1.0000 \\
+BF & 0.9048 $\pm$ 0.1145 & 0.9700 & 1.0000 & 0.9198 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Coverage results ($\geq 95\%$) and statistical verification for sigmoid function.}
+\label{tab:cov-overall-sigmoid-stats}
+\end{table}
